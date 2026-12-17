@@ -33,6 +33,7 @@ include 'koneksi.php';
             <th>ID</th>
             <th>Username</th>
             <th>Role</th>
+            <th>Aksi</th>
         </tr>
 
         <?php
@@ -46,6 +47,11 @@ include 'koneksi.php';
             <td><?= $baris['id_user']; ?></td>
             <td><?= $baris['username']; ?></td>
             <td><?= $baris['role']; ?></td>
+            <td>
+                <a href="hapus.php?id=<?php echo $baris['id_user']; ?>"
+
+                onclick="return confirm ('Yakin ingin menghapus data ini?')">Hapus</a>
+            </td>
         </tr>
         <?php 
                 }
